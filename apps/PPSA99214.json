@@ -1,0 +1,14 @@
+{
+  "titleid": "PPSA99214",
+  "name": "Fable II",
+  "kind": "game",
+  "category": "console-ports",
+  "description": "Experimental PS5 port for Fable 2",
+  "license": "MIT",
+  "author": "Dragonscales",
+  "version": "ps5-public-build-beta",
+  "source_repo": "https://github.com/dragonscales123/Fable-2-RecompPS5",
+  "artifact_url": "https://github.com/dragonscales123/Fable-2-RecompPS5/releases/download/ps5-public-build-beta/Fable2-PS5-PPSA99214-ps5-public-build-beta.zip",
+  "sha256": "00dce47d681eacc4aa8a5ac0e0d2870e13efbeeda14d2143c85965a792400543",
+  "icon_url": "https://raw.githubusercontent.com/dragonscales123/Fable-2-RecompPS5/refs/heads/ps5-port/assets/icon0.local.png"
+}
